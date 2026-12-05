@@ -44,4 +44,3 @@ The create endpoint is an early development step. Add sign-in and server-side ow
 ## Configuration
 
 Copy `.env.example` to `.env` only if you need to change the local API proxy target. The API listens on port `3001` by default; you can override it with the `PORT` environment variable. The current API does not need credentials or a database. Do not put private Supabase keys in frontend `VITE_` variables; when Supabase is added, server-only secrets belong on the server.
-
